@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4d8">
+<title>Gomitas — A little burst of happy</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@500;600;700;800;900&display=swap');
+:root{--orange:#e06408;--navy:#0f2284;--blue:#7ba1d0;--cream:#fff4d8;--purple:#642c82;--ink:#241b37;--white:#fffdf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--navy);font-family:'Nunito',sans-serif;overflow-x:hidden}button,a{font:inherit}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+nav{height:86px;display:flex;align-items:center;justify-content:space-between;position:absolute;z-index:10;top:0;left:0;width:100%;padding:0 5%;}.navlogo{width:142px;mix-blend-mode:multiply}.navlinks{display:flex;gap:32px;align-items:center;font-weight:900;font-size:14px}.navlinks a{transition:.2s}.navlinks a:hover{color:var(--orange);transform:translateY(-2px)}.navcta{background:var(--navy);color:white;padding:12px 21px;border-radius:999px;box-shadow:0 5px 0 #08165b}
+.hero{min-height:760px;padding:145px 0 70px;position:relative;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 72% 48%,#ffe7a9 0,transparent 38%),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:3px;font-weight:1000;color:var(--purple);display:inline-flex;align-items:center;gap:9px}.eyebrow:before{content:"";width:24px;height:3px;background:var(--orange);border-radius:4px}
+h1,h2,h3,p{margin-top:0}h1{font-family:'Baloo 2',sans-serif;font-size:clamp(66px,8vw,112px);line-height:.86;letter-spacing:-4px;margin:24px 0;color:var(--navy);font-weight:800}h1 span{color:var(--orange);display:block;text-shadow:3px 4px 0 #ffd18d}.hero-copy{font-size:19px;line-height:1.6;max-width:440px;color:#51465a;font-weight:700}.actions{display:flex;gap:14px;align-items:center;margin-top:28px;flex-wrap:wrap}.btn{border:0;border-radius:999px;padding:15px 25px;font-weight:1000;cursor:pointer;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-4px) rotate(-1deg)}.primary{background:var(--orange);color:white;box-shadow:0 6px 0 #a94300}.secondary{background:white;color:var(--navy);box-shadow:0 5px 0 #e5d7b8}.hero-art{position:relative;min-height:500px;display:grid;place-items:center}.mascot{width:min(100%,550px);height:500px;object-fit:contain;filter:drop-shadow(0 22px 14px #57330b20);animation:bob 4s ease-in-out infinite;mix-blend-mode:multiply;cursor:pointer;transition:transform .25s}.mascot:hover{transform:rotate(3deg) scale(1.035)}@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -13px}}.sticker{position:absolute;background:#fffdf7;border:2px solid var(--navy);border-radius:50%;width:106px;height:106px;display:grid;place-items:center;text-align:center;font-family:'Baloo 2';font-weight:800;font-size:18px;line-height:1.05;transform:rotate(12deg);box-shadow:4px 5px 0 var(--navy);right:3%;top:7%}.spark{position:absolute;font-size:36px;color:var(--orange);animation:twinkle 2s infinite alternate}.s1{left:2%;top:17%}.s2{right:0;bottom:15%;animation-delay:.7s}.s3{left:13%;bottom:11%;animation-delay:1.1s}@keyframes twinkle{to{transform:rotate(25deg) scale(.7)}}
+.ticker{background:var(--navy);color:var(--cream);padding:15px 0;overflow:hidden;white-space:nowrap;font-family:'Baloo 2';font-size:22px;font-weight:800;letter-spacing:1px}.ticker-track{display:inline-block;animation:marquee 24s linear infinite}.ticker span{padding:0 25px}.ticker b{color:#ffad45}@keyframes marquee{to{transform:translateX(-50%)}}
+section{padding:105px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 48px}.section-head h2{font:800 clamp(42px,6vw,68px)/.98 'Baloo 2';letter-spacing:-1px;margin:14px 0;color:var(--navy)}.section-head p{color:#665a69;font-weight:700;font-size:17px;line-height:1.6}.flavours{background:#fffaf0;position:relative}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.flavour-card{background:var(--cream);border:2px solid #f1dfb8;border-radius:28px;padding:27px 25px 25px;min-height:270px;position:relative;overflow:hidden;transition:.25s;transform-style:preserve-3d}.flavour-card:hover{transform:translateY(-9px) rotate(-1deg);box-shadow:0 14px 0 #ead7ad}.fruit{height:118px;display:flex;align-items:center;justify-content:center;font-size:76px;filter:drop-shadow(0 8px 3px #4a2d1c22);transition:.3s}.flavour-card:hover .fruit{transform:translateY(-6px) rotate(9deg) scale(1.12)}.flavour-card h3{font:800 27px 'Baloo 2';margin:12px 0 4px;color:var(--navy)}.flavour-card p{margin:0;color:#695e6c;font-weight:700;line-height:1.5}.tag{position:absolute;right:17px;top:16px;background:white;border-radius:999px;padding:6px 11px;font-size:10px;text-transform:uppercase;letter-spacing:1px;font-weight:1000;color:var(--purple)}
+.gomi-section{background:var(--blue);color:var(--navy);position:relative;overflow:hidden}.gomi-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:45px}.gomi-photo{background:var(--cream);border-radius:34px;padding:14px;box-shadow:12px 13px 0 var(--navy);transform:rotate(-2deg)}.gomi-photo img{width:100%;display:block;border-radius:24px;mix-blend-mode:multiply}.gomi-copy h2{font:800 clamp(45px,6vw,72px)/.94 'Baloo 2';margin:15px 0 20px}.gomi-copy p{font-size:18px;line-height:1.7;font-weight:800;color:#24346e}.moods{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.mood{border:2px solid var(--navy);background:#ffffff88;color:var(--navy);border-radius:999px;padding:9px 15px;font-weight:1000;cursor:pointer;transition:.2s}.mood.active,.mood:hover{background:var(--navy);color:white;transform:rotate(-3deg)}.mood-note{font-weight:900;margin-top:14px;min-height:26px;color:#15266e}
+.play{background:var(--cream);text-align:center}.playbox{background:var(--navy);border-radius:38px;padding:60px 25px;color:white;position:relative;overflow:hidden;box-shadow:0 12px 0 #09165e}.playbox:before,.playbox:after{content:"";position:absolute;border:2px solid #ffffff30;border-radius:50%;width:300px;height:300px}.playbox:before{left:-130px;top:-190px}.playbox:after{right:-120px;bottom:-220px}.playbox h2{font:800 clamp(42px,6vw,68px)/.95 'Baloo 2';margin:15px 0}.playbox p{color:#dce7ff;font-size:17px;font-weight:700}.fruit-playground{height:120px;display:flex;justify-content:center;align-items:center;gap:18px;position:relative}.floatfruit{font-size:52px;cursor:grab;user-select:none;filter:drop-shadow(0 7px 0 #07165c);transition:transform .2s}.floatfruit:hover{transform:translateY(-12px) rotate(18deg) scale(1.2)}.playbox .btn{position:relative;z-index:1;background:var(--cream);color:var(--navy);box-shadow:0 5px 0 #c8b98f}.footer{background:#f4e4bd;padding:50px 0 25px;color:var(--navy)}.footer-top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:28px;border-bottom:1px solid #d9c89f}.footer img{width:150px;mix-blend-mode:multiply}.footer p{font-weight:800;color:#65586b;margin:0}.footer-bottom{display:flex;justify-content:space-between;padding-top:20px;font-size:12px;font-weight:900;color:#74687a}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:translateY(0)}.confetti{position:fixed;z-index:99;pointer-events:none;font-size:24px;animation:pop 1.2s ease-out forwards}@keyframes pop{0%{opacity:1;transform:translate(0,0) scale(.5)}100%{opacity:0;transform:translate(var(--x),-130px) rotate(220deg) scale(1.3)}}
+@media(max-width:800px){nav{height:72px}.navlogo{width:112px}.navlinks{gap:13px;font-size:12px}.navlinks .navcta{padding:9px 13px}.hero{padding-top:115px;min-height:auto}.hero-grid,.gomi-grid{grid-template-columns:1fr}.hero-copy{font-size:17px}.hero-art{min-height:390px}.mascot{height:390px}.sticker{right:8%;top:0;width:85px;height:85px;font-size:15px}.cards{grid-template-columns:1fr}.flavour-card{min-height:220px}.fruit{height:90px}.gomi-photo{max-width:560px;margin:0 auto}.gomi-copy{text-align:center}.moods{justify-content:center}section{padding:75px 0}.footer-top,.footer-bottom{flex-direction:column;text-align:center}.footer-top{gap:14px}}
+@media(max-width:440px){.navlinks a:not(.navcta){display:none}h1{font-size:68px}.hero-art{min-height:330px}.mascot{height:330px}.sticker{right:0}.playbox{padding:45px 18px}.floatfruit{font-size:40px}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#home" aria-label="Gomitas home"><img class="navlogo" src="assets/gomitas-wordmark.webp" alt="Gomitas"></a>
+  <div class="navlinks"><a href="#flavours">The good stuff</a><a href="#gomi">Meet Gomi</a><a href="#play">Play</a><a class="navcta" href="#play">Let's go!</a></div>
+</nav>
+<header class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div class="hero-copy-block">
+   <span class="eyebrow">A tiny bit of sunshine</span>
+   <h1>GOOD<br><span>VIBES.</span></h1>
+   <p class="hero-copy">A little colour. A little chaos. A whole lot of happy. Welcome to the bright, fruity little world of Gomitas.</p>
+   <div class="actions"><a class="btn primary" href="#flavours">Take a fruity peek ↗</a><a class="btn secondary" href="#gomi">Who's Gomi?</a></div>
+  </div>
+  <div class="hero-art">
+   <span class="spark s1">✳</span><span class="spark s2">✦</span><span class="spark s3">✧</span>
+   <img class="mascot" src="assets/gomi-mascot.webp" alt="Gomi, the orange and purple Gomitas bear mascot" title="Psst... give Gomi a click!">
+   <div class="sticker">FRUITY<br>MOOD<br>✷</div>
+  </div>
+ </div>
+</header>
+<div class="ticker"><div class="ticker-track"><span>ORANGE YOU HAPPY? <b>✦</b></span><span>GOOD THINGS ARE GROWING <b>✿</b></span><span>STAY A LITTLE JUICY <b>✦</b></span><span>ORANGE YOU HAPPY? <b>✦</b></span><span>GOOD THINGS ARE GROWING <b>✿</b></span><span>STAY A LITTLE JUICY <b>✦</b></span></div></div>
+<section class="flavours" id="flavours">
+ <div class="wrap">
+  <div class="section-head reveal"><span class="eyebrow">A colourful little corner</span><h2>Pick your happy.</h2><p>Good things come in bright colours. Explore the Gomitas world, where every little detail is made to make you smile.</p></div>
+  <div class="cards">
+   <article class="flavour-card reveal"><span class="tag">Sunny side up</span><div class="fruit">🍊</div><h3>Orange energy</h3><p>For the big ideas, loud laughs and let's-do-this kind of days.</p></article>
+   <article class="flavour-card reveal"><span class="tag">Berry lovely</span><div class="fruit">🫐</div><h3>Berry bright</h3><p>A little dreamy, a little playful. Basically, main-character energy.</p></article>
+   <article class="flavour-card reveal"><span class="tag">Extra sprinkles</span><div class="fruit">🍬</div><h3>Sweet surprises</h3><p>Because the best moments are the ones you didn't plan.</p></article>
+  </div>
+ </div>
+</section>
+<section class="gomi-section" id="gomi">
+ <div class="wrap gomi-grid">
+  <div class="gomi-photo reveal"><img src="assets/gomi-mascot.webp" alt="Gomi shown from the front, side and back"></div>
+  <div class="gomi-copy reveal"><span class="eyebrow">Your new fruity friend</span><h2>Meet Gomi.<br>Your mood, but cuter.</h2><p>One Gomi. A million little moods. Sometimes curious, sometimes cosy, always bringing a little extra sunshine. Tap a mood and see what Gomi's feeling today.</p>
+   <div class="moods"><button class="mood active" data-mood="teaching">✏️ Curious</button><button class="mood" data-mood="peeking">👀 Peekaboo</button><button class="mood" data-mood="chilling">🕶️ Chilling</button><button class="mood" data-mood="cosy">🫐 Cosy</button></div>
+   <div class="mood-note" id="moodNote">Gomi is curious about everything!</div>
+  </div>
+ </div>
+</section>
+<section class="play" id="play">
+ <div class="wrap">
+  <div class="playbox reveal">
+   <span class="eyebrow" style="color:#ffd18d">Your daily dose of yay</span>
+   <h2>Well, hello there<br>sunshine!</h2>
+   <p>Give the fruit a little boop. Go on. You know you want to.</p>
+   <div class="fruit-playground"><span class="floatfruit" role="button" tabindex="0">🍊</span><span class="floatfruit" role="button" tabindex="0">🫐</span><span class="floatfruit" role="button" tabindex="0">🍓</span><span class="floatfruit" role="button" tabindex="0">🍋</span><span class="floatfruit" role="button" tabindex="0">🍒</span></div>
+   <button class="btn" id="yay">MAKE IT A HAPPY DAY ✨</button>
+  </div>
+ </div>
+</section>
+<footer class="footer">
+ <div class="wrap">
+  <div class="footer-top"><img src="assets/gomitas-logo.webp" alt="Gomitas logo"><p>Keep it colourful. Keep it kind. Keep it a little silly. ♡</p></div>
+  <div class="footer-bottom"><span>© <span id="year"></span> GOMITAS</span><span>MADE OF LITTLE HAPPY THINGS ✦</span></div>
+ </div>
+</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const notes={teaching:'Gomi is curious about everything!',peeking:'Psst… Gomi sees you. 👀',chilling:'No plans. Just vibes. 😎',cosy:'Currently accepting blueberries and cuddles. 🫐'};
+document.querySelectorAll('.mood').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.mood').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.getElementById('moodNote').textContent=notes[btn.dataset.mood];}));
+function sprinkle(x,y){const bits=['✦','✿','🍊','🫐','♡','✧'];for(let i=0;i<9;i++){const el=document.createElement('span');el.className='confetti';el.textContent=bits[Math.floor(Math.random()*bits.length)];el.style.left=x+'px';el.style.top=y+'px';el.style.setProperty('--x',(Math.random()*180-90)+'px');document.body.appendChild(el);setTimeout(()=>el.remove(),1300);}}
+document.querySelectorAll('.floatfruit').forEach(f=>{const pop=()=>{f.animate([{transform:'scale(1)'},{transform:'scale(1.45) rotate(20deg)'},{transform:'scale(1)'}],{duration:380});const r=f.getBoundingClientRect();sprinkle(r.left+r.width/2,r.top+r.height/2);};f.addEventListener('click',pop);f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pop();}});});
+document.getElementById('yay').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect();sprinkle(r.left+r.width/2,r.top);e.currentTarget.textContent='YOU JUST MADE GOMI’S DAY! ♡';});
+document.querySelector('.mascot').addEventListener('click',e=>{e.currentTarget.animate([{transform:'rotate(0)'},{transform:'rotate(-7deg) scale(1.05)'},{transform:'rotate(7deg)'},{transform:'rotate(0)'}],{duration:600});const r=e.currentTarget.getBoundingClientRect();sprinkle(r.left+r.width/2,r.top+r.height/2);});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
